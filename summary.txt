@@ -1,0 +1,3 @@
+This assignment covered IPv4 networking and Linux process management.
+I practised Git repositories, branches, commits, and merging.
+I also learned how to manage files and processes using Ubuntu commands.
